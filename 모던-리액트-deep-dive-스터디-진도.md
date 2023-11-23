@@ -45,9 +45,9 @@
 > - [ ] 3.1.5 useRef
 
 *이동호 조지현*
-> - [ ] 3.6~8 useContext
-> - [ ] 3.1.9 useReducer
-> - [ ] 3.1.10 useImperativeHandle
+> - [ ] 3.1.6 useContext
+> - [ ] 3.1.7 useReducer
+> - [ ] 3.1.8 useImperativeHandle
 
 *신승민 정소이*
 > - [ ] 3.1.9 useLayoutEffect
